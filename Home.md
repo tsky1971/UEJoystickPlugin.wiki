@@ -1,3 +1,3 @@
 Welcome to the UEJoystickPlugin wiki!
 
-[HowTo](https://youtu.be/9SG73cxi5_A)
+[This HowTo should give you an intial view howto use the plugin.](https://youtu.be/9SG73cxi5_A)
